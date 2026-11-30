@@ -2981,16 +2981,16 @@
         },
         {
             "name": "ergebnis/rector-rules",
-            "version": "1.22.0",
+            "version": "1.22.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-rules.git",
-                "reference": "9e1be25d5182511d98a4946fd3a7bfcc19c11d43"
+                "reference": "acf006a1e77029d4ca0b746c9709f8feb340790d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/9e1be25d5182511d98a4946fd3a7bfcc19c11d43",
-                "reference": "9e1be25d5182511d98a4946fd3a7bfcc19c11d43",
+                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/acf006a1e77029d4ca0b746c9709f8feb340790d",
+                "reference": "acf006a1e77029d4ca0b746c9709f8feb340790d",
                 "shasum": ""
             },
             "require": {
@@ -3048,7 +3048,7 @@
                 "security": "https://github.com/ergebnis/rector-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-rules"
             },
-            "time": "2026-11-24T15:50:45+00:00"
+            "time": "2026-11-26T21:51:16+00:00"
         },
         {
             "name": "ergebnis/version",
@@ -8080,16 +8080,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -8131,9 +8131,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00"
+            "time": "2026-11-28T17:47:43+00:00"
         },
         {
             "name": "nikolaposa/version",
