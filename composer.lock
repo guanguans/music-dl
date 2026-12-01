@@ -2977,16 +2977,16 @@
         },
         {
             "name": "ergebnis/rector-rules",
-            "version": "1.22.1",
+            "version": "1.22.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-rules.git",
-                "reference": "acf006a1e77029d4ca0b746c9709f8feb340790d"
+                "reference": "794cdd8b3c158f545db9c63d0ad57cb73df001a9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/acf006a1e77029d4ca0b746c9709f8feb340790d",
-                "reference": "acf006a1e77029d4ca0b746c9709f8feb340790d",
+                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/794cdd8b3c158f545db9c63d0ad57cb73df001a9",
+                "reference": "794cdd8b3c158f545db9c63d0ad57cb73df001a9",
                 "shasum": ""
             },
             "require": {
@@ -3044,7 +3044,7 @@
                 "security": "https://github.com/ergebnis/rector-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-rules"
             },
-            "time": "2026-11-26T21:51:16+00:00"
+            "time": "2026-11-28T10:36:28+00:00"
         },
         {
             "name": "ergebnis/version",
