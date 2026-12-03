@@ -2977,16 +2977,16 @@
         },
         {
             "name": "ergebnis/rector-rules",
-            "version": "1.22.2",
+            "version": "1.22.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-rules.git",
-                "reference": "794cdd8b3c158f545db9c63d0ad57cb73df001a9"
+                "reference": "65f3aee9f15bca3b77ffe15e7255140e7dc348d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/794cdd8b3c158f545db9c63d0ad57cb73df001a9",
-                "reference": "794cdd8b3c158f545db9c63d0ad57cb73df001a9",
+                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/65f3aee9f15bca3b77ffe15e7255140e7dc348d5",
+                "reference": "65f3aee9f15bca3b77ffe15e7255140e7dc348d5",
                 "shasum": ""
             },
             "require": {
@@ -2996,16 +2996,16 @@
                 "rector/rector": "^2.8.4"
             },
             "require-dev": {
-                "ergebnis/classy": "^3.1.0",
-                "ergebnis/composer-normalize": "^2.57.0",
-                "ergebnis/data-provider": "^3.7.1",
-                "ergebnis/license": "^2.9.0",
-                "ergebnis/php-cs-fixer-config": "^6.65.0",
-                "ergebnis/phpunit-slow-test-detector": "^2.27.0",
+                "ergebnis/classy": "^3.2.0",
+                "ergebnis/composer-normalize": "^2.58.0",
+                "ergebnis/data-provider": "^3.8.0",
+                "ergebnis/license": "^2.10.0",
+                "ergebnis/php-cs-fixer-config": "^6.66.0",
+                "ergebnis/phpunit-slow-test-detector": "^2.28.0",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan-deprecation-rules": "^2.0.5",
-                "phpstan/phpstan-phpunit": "^2.1.2",
-                "phpstan/phpstan-strict-rules": "^2.1.1",
+                "phpstan/phpstan-deprecation-rules": "^2.0.6",
+                "phpstan/phpstan-phpunit": "^2.1.4",
+                "phpstan/phpstan-strict-rules": "^2.1.2",
                 "phpunit/phpunit": "^9.6.33",
                 "sebastian/diff": "^4.0.6",
                 "symfony/filesystem": "^5.4.56 || ^6.4.50 || ^7.4.23 || ^8.1.11",
@@ -3044,7 +3044,7 @@
                 "security": "https://github.com/ergebnis/rector-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-rules"
             },
-            "time": "2026-11-28T10:36:28+00:00"
+            "time": "2026-11-29T20:27:40+00:00"
         },
         {
             "name": "ergebnis/version",
