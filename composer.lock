@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cdfb1cead8d91ca94fd06aef7022b3d3",
+    "content-hash": "b84c4280b4a8812aa9f1228105b9626c",
     "packages": [
         {
             "name": "wikimedia/composer-merge-plugin",
@@ -103,59 +103,6 @@
                 "source": "https://github.com/adamwojs/php-cs-fixer-phpdoc-force-fqcn/tree/v2.0"
             },
             "time": "2021-08-23T07:54:35+00:00"
-        },
-        {
-            "name": "archtechx/enums",
-            "version": "v1.1.2",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/archtechx/enums.git",
-                "reference": "81375b71c176f680880a95e7448d84258cfb5c72"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/archtechx/enums/zipball/81375b71c176f680880a95e7448d84258cfb5c72",
-                "reference": "81375b71c176f680880a95e7448d84258cfb5c72",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "larastan/larastan": "^2.4",
-                "orchestra/testbench": "^8.0 || ^9.0",
-                "pestphp/pest": "^2.0",
-                "pestphp/pest-plugin-laravel": "^2.0"
-            },
-            "type": "library",
-            "extra": {
-                "phpstan": {
-                    "includes": [
-                        "extension.neon"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "ArchTech\\Enums\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Samuel Štancl",
-                    "email": "samuel@archte.ch"
-                }
-            ],
-            "description": "Helpers for making PHP enums more lovable.",
-            "support": {
-                "issues": "https://github.com/archtechx/enums/issues",
-                "source": "https://github.com/archtechx/enums/tree/v1.1.2"
-            },
-            "time": "2025-06-06T23:15:09+00:00"
         },
         {
             "name": "bamarni/composer-bin-plugin",
@@ -508,6 +455,55 @@
             "time": "2026-09-12T10:28:18+00:00"
         },
         {
+            "name": "brick/varexporter",
+            "version": "0.7.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/brick/varexporter.git",
+                "reference": "b3a50b8f630a9ed5015ea3e1f00479af261ed80d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/brick/varexporter/zipball/b3a50b8f630a9ed5015ea3e1f00479af261ed80d",
+                "reference": "b3a50b8f630a9ed5015ea3e1f00479af261ed80d",
+                "shasum": ""
+            },
+            "require": {
+                "nikic/php-parser": "^5.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "php-coveralls/php-coveralls": "^2.2",
+                "phpunit/phpunit": "^11.0",
+                "vimeo/psalm": "6.14.3"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Brick\\VarExporter\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "A powerful alternative to var_export(), which can export closures and objects without __set_state()",
+            "keywords": [
+                "var_export"
+            ],
+            "support": {
+                "issues": "https://github.com/brick/varexporter/issues",
+                "source": "https://github.com/brick/varexporter/tree/0.7.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/BenMorel",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-01-06T22:56:00+00:00"
+        },
+        {
             "name": "canvural/larastan-strict-rules",
             "version": "3.0.4",
             "source": {
@@ -697,76 +693,6 @@
                 }
             ],
             "time": "2022-12-23T10:58:28+00:00"
-        },
-        {
-            "name": "codezero/browser-locale",
-            "version": "3.4.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/codezero-be/browser-locale.git",
-                "reference": "dd6c50e5557b06b57960df6db7f52e85ef683e5e"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/codezero-be/browser-locale/zipball/dd6c50e5557b06b57960df6db7f52e85ef683e5e",
-                "reference": "dd6c50e5557b06b57960df6db7f52e85ef683e5e",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^7.0|^8.0"
-            },
-            "require-dev": {
-                "mockery/mockery": "^1.3.3",
-                "phpunit/phpunit": "^6.0|^7.0|^8.0|^9.0"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "CodeZero\\BrowserLocale\\Laravel\\BrowserLocaleServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "CodeZero\\BrowserLocale\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Ivan Vermeyen",
-                    "email": "ivan@codezero.be"
-                }
-            ],
-            "description": "Get the most preferred locales from your visitor's browser.",
-            "keywords": [
-                "browser",
-                "country",
-                "detect",
-                "language",
-                "locale",
-                "php",
-                "website"
-            ],
-            "support": {
-                "issues": "https://github.com/codezero-be/browser-locale/issues",
-                "source": "https://github.com/codezero-be/browser-locale/tree/3.4.0"
-            },
-            "funding": [
-                {
-                    "url": "https://paypal.me/ivanvermeyen",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://ko-fi.com/ivanvermeyen",
-                    "type": "ko_fi"
-                }
-            ],
-            "time": "2024-03-02T12:51:17+00:00"
         },
         {
             "name": "composer/ca-bundle",
@@ -1724,166 +1650,6 @@
                 }
             ],
             "time": "2026-10-01T06:59:29+00:00"
-        },
-        {
-            "name": "dragon-code/contracts",
-            "version": "2.25.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/TheDragonCode/contracts.git",
-                "reference": "13d1254801026be5ba33cf1309a414953869175f"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/TheDragonCode/contracts/zipball/13d1254801026be5ba33cf1309a414953869175f",
-                "reference": "13d1254801026be5ba33cf1309a414953869175f",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^7.2.5 || ^8.0",
-                "psr/http-message": "^1.0.1 || ^2.0",
-                "symfony/http-kernel": "^4.0 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
-                "symfony/polyfill-php80": "^1.23"
-            },
-            "conflict": {
-                "andrey-helldar/contracts": "*"
-            },
-            "require-dev": {
-                "illuminate/database": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "phpdocumentor/reflection-docblock": "^5.0 || ^6.0"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "DragonCode\\Contracts\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://dragon-code.pro"
-                }
-            ],
-            "description": "A set of contracts for any project",
-            "keywords": [
-                "contracts",
-                "interfaces"
-            ],
-            "support": {
-                "source": "https://github.com/TheDragonCode/contracts"
-            },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "abandoned": true,
-            "time": "2026-03-17T21:50:20+00:00"
-        },
-        {
-            "name": "dragon-code/support",
-            "version": "6.17.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/TheDragonCode/support.git",
-                "reference": "82a465953267989883d64b921e9725600a5073b5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/TheDragonCode/support/zipball/82a465953267989883d64b921e9725600a5073b5",
-                "reference": "82a465953267989883d64b921e9725600a5073b5",
-                "shasum": ""
-            },
-            "require": {
-                "dragon-code/contracts": "^2.22.0",
-                "ext-bcmath": "*",
-                "ext-ctype": "*",
-                "ext-dom": "*",
-                "ext-json": "*",
-                "ext-mbstring": "*",
-                "php": "^8.1",
-                "psr/http-message": "^1.0.1 || ^2.0",
-                "voku/portable-ascii": "^1.4.8 || ^2.0.1"
-            },
-            "conflict": {
-                "andrey-helldar/support": "*"
-            },
-            "require-dev": {
-                "illuminate/contracts": "^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "phpunit/phpunit": "^9.6 || ^11.0 || ^12.0",
-                "symfony/var-dumper": "^6.0 || ^7.0"
-            },
-            "suggest": {
-                "dragon-code/laravel-support": "Various helper files for the Laravel and Lumen frameworks",
-                "symfony/thanks": "Give thanks (in the form of a GitHub) to your fellow PHP package maintainers"
-            },
-            "type": "library",
-            "extra": {
-                "dragon-code": {
-                    "docs-generator": {
-                        "preview": {
-                            "brand": "php",
-                            "vendor": "The Dragon Code"
-                        }
-                    }
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "DragonCode\\Support\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://dragon-code.pro"
-                }
-            ],
-            "description": "Support package is a collection of helpers and tools for any project.",
-            "keywords": [
-                "dragon",
-                "dragon-code",
-                "framework",
-                "helper",
-                "helpers",
-                "laravel",
-                "php",
-                "support",
-                "symfony",
-                "yii",
-                "yii2"
-            ],
-            "support": {
-                "issues": "https://github.com/TheDragonCode/support/issues",
-                "source": "https://github.com/TheDragonCode/support"
-            },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "abandoned": "illuminate/support",
-            "time": "2026-04-03T15:06:29+00:00"
         },
         {
             "name": "dragonmantank/cron-expression",
@@ -4198,22 +3964,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.0",
+            "version": "8.6.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8"
+                "reference": "f2ac974d8335478af49fe4a1dc201e5a338b990d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ba6574fd975ab16f87dc356729a36777c03851e8",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f2ac974d8335478af49fe4a1dc201e5a338b990d",
+                "reference": "f2ac974d8335478af49fe4a1dc201e5a338b990d",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "guzzlehttp/promises": "^3.2",
-                "guzzlehttp/psr7": "^3.6",
+                "guzzlehttp/psr7": "^3.6.1",
                 "php": "^7.4 || ^8.0",
                 "psr/http-client": "^1.0",
                 "psr/http-factory": "^1.0",
@@ -4305,7 +4071,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.6.4"
             },
             "funding": [
                 {
@@ -4321,7 +4087,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:48:13+00:00"
+            "time": "2026-12-07T03:06:47+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -4409,16 +4175,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.6.0",
+            "version": "3.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "1fa0f8319c046b7dec80030460254283d851388e"
+                "reference": "6f23394b2526b93712bd77d2036243304c90beaa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/1fa0f8319c046b7dec80030460254283d851388e",
-                "reference": "1fa0f8319c046b7dec80030460254283d851388e",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/6f23394b2526b93712bd77d2036243304c90beaa",
+                "reference": "6f23394b2526b93712bd77d2036243304c90beaa",
                 "shasum": ""
             },
             "require": {
@@ -4510,7 +4276,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.6.0"
+                "source": "https://github.com/guzzle/psr7/tree/3.6.1"
             },
             "funding": [
                 {
@@ -4526,7 +4292,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T00:00:35+00:00"
+            "time": "2026-12-06T00:13:29+00:00"
         },
         {
             "name": "guzzlehttp/uri-template",
@@ -5073,41 +4839,24 @@
         },
         {
             "name": "laravel-lang/actions",
-            "version": "1.13.2",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Laravel-Lang/actions.git",
-                "reference": "5e9bbd3b8af3fed4b733e424c56810b0d3e81377"
+                "reference": "4502e1efd0604543a3b594c3292e3da76d2bf66f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/actions/zipball/5e9bbd3b8af3fed4b733e424c56810b0d3e81377",
-                "reference": "5e9bbd3b8af3fed4b733e424c56810b0d3e81377",
+                "url": "https://api.github.com/repos/Laravel-Lang/actions/zipball/4502e1efd0604543a3b594c3292e3da76d2bf66f",
+                "reference": "4502e1efd0604543a3b594c3292e3da76d2bf66f",
                 "shasum": ""
             },
             "require": {
-                "ext-json": "*",
-                "laravel-lang/publisher": "^14.0 || ^15.0 || ^16.0",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "laravel-lang/status-generator": "^2.3.1",
-                "phpunit/phpunit": "^10.0 || ^11.0 || ^12.0",
-                "symfony/var-dumper": "^6.3 || ^7.0"
+                "laravel-lang/library": "self.version",
+                "laravel-lang/publisher": "self.version",
+                "php": "^8.3"
             },
             "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "LaravelLang\\Actions\\ServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\Actions\\": "src/"
-                }
-            },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
@@ -5115,8 +4864,7 @@
             "authors": [
                 {
                     "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://dragon-code.pro"
+                    "email": "helldar@dragon-code.pro"
                 },
                 {
                     "name": "Laravel Lang Team",
@@ -5124,67 +4872,40 @@
                 }
             ],
             "description": "Translation of buttons and other action elements",
+            "homepage": "https://laravel-lang.com",
             "keywords": [
                 "actions",
                 "buttons",
+                "i18n",
                 "lang",
-                "languages",
                 "laravel",
                 "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/actions/issues",
-                "source": "https://github.com/Laravel-Lang/actions/tree/1.13.2"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-05-30T12:11:11+00:00"
+            "time": "2026-12-02T03:47:25+00:00"
         },
         {
             "name": "laravel-lang/attributes",
-            "version": "2.16.5",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Laravel-Lang/attributes.git",
-                "reference": "313d064f7fb1262a98349157d9754dafc5fdead6"
+                "reference": "b59f4b4d94ebaae6edff50f1e77300d9f298d2b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/attributes/zipball/313d064f7fb1262a98349157d9754dafc5fdead6",
-                "reference": "313d064f7fb1262a98349157d9754dafc5fdead6",
+                "url": "https://api.github.com/repos/Laravel-Lang/attributes/zipball/b59f4b4d94ebaae6edff50f1e77300d9f298d2b0",
+                "reference": "b59f4b4d94ebaae6edff50f1e77300d9f298d2b0",
                 "shasum": ""
             },
             "require": {
-                "ext-json": "*",
-                "laravel-lang/publisher": "^14.0 || ^15.0 || ^16.0",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "laravel-lang/status-generator": "^1.19 || ^2.0",
-                "phpunit/phpunit": "^10.0 || ^11.0 || ^12.0",
-                "symfony/var-dumper": "^6.0 || ^7.0"
+                "laravel-lang/library": "self.version",
+                "laravel-lang/publisher": "self.version",
+                "php": "^8.3"
             },
             "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "LaravelLang\\Attributes\\ServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\Attributes\\": "src/"
-                }
-            },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
@@ -5200,65 +4921,49 @@
                 }
             ],
             "description": "Translation of form element names",
+            "homepage": "https://laravel-lang.com",
             "keywords": [
+                "Laravel-lang",
                 "attributes",
-                "fields",
-                "form",
+                "i18n",
                 "lang",
-                "languages",
-                "laravel",
                 "messages",
-                "translations",
-                "validation"
+                "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/attributes/issues",
-                "source": "https://github.com/Laravel-Lang/attributes/tree/2.16.5"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-11-04T11:47:31+00:00"
+            "time": "2026-12-02T03:47:25+00:00"
         },
         {
             "name": "laravel-lang/common",
-            "version": "6.9.0",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Laravel-Lang/common.git",
-                "reference": "7c7c00a493ec6718d09559470b51110b42193cfa"
+                "reference": "21a547cf043d9945b68d27b5ab982ed3a4f8c12d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/common/zipball/7c7c00a493ec6718d09559470b51110b42193cfa",
-                "reference": "7c7c00a493ec6718d09559470b51110b42193cfa",
+                "url": "https://api.github.com/repos/Laravel-Lang/common/zipball/21a547cf043d9945b68d27b5ab982ed3a4f8c12d",
+                "reference": "21a547cf043d9945b68d27b5ab982ed3a4f8c12d",
                 "shasum": ""
             },
             "require": {
-                "laravel-lang/actions": "^1.9",
-                "laravel-lang/attributes": "^2.12",
-                "laravel-lang/http-statuses": "^3.8",
-                "laravel-lang/json-fallback": "^2.2",
-                "laravel-lang/lang": "^13.12 || ^14.0 || ^15.5.1",
-                "laravel-lang/locales": "^2.10",
-                "laravel-lang/models": "^1.3",
-                "laravel-lang/moonshine": "^1.2",
-                "laravel-lang/publisher": "^16.5",
-                "laravel-lang/routes": "^1.7",
-                "laravel-lang/starter-kits": "^1.0",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "orchestra/testbench": "^8.17 || ^9.1.2 || ^10.0 || ^11.0",
-                "phpunit/phpunit": "^10.5.20 || ^11.0 || ^12.0",
-                "symfony/var-dumper": "^6.4 || ^7.1.1 || ^8.0"
+                "laravel-lang/actions": "self.version",
+                "laravel-lang/attributes": "self.version",
+                "laravel-lang/country-names": "self.version",
+                "laravel-lang/currency-names": "self.version",
+                "laravel-lang/http-statuses": "self.version",
+                "laravel-lang/json-fallback": "self.version",
+                "laravel-lang/lang": "self.version",
+                "laravel-lang/locale-names": "self.version",
+                "laravel-lang/locales": "self.version",
+                "laravel-lang/models": "self.version",
+                "laravel-lang/moonshine": "self.version",
+                "laravel-lang/routes": "self.version",
+                "laravel-lang/starter-kits": "self.version",
+                "php": "^8.3"
             },
             "type": "library",
             "notification-url": "https://packagist.org/downloads/",
@@ -5267,93 +4972,60 @@
             ],
             "authors": [
                 {
-                    "name": "Laravel-Lang Team",
-                    "homepage": "https://github.com/Laravel-Lang"
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
                 },
                 {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://dragon-code.pro"
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://github.com/Laravel-Lang"
                 }
             ],
             "description": "Easily connect the necessary language packs to the application",
             "keywords": [
                 "Laravel-lang",
-                "actions",
-                "attribute",
                 "attributes",
-                "breeze",
-                "buttons",
-                "cashier",
-                "fortify",
-                "framework",
-                "http",
-                "http-status",
-                "http-status-code",
+                "http-status-codes",
                 "i18n",
-                "jetstream",
                 "lang",
                 "language",
-                "languages",
-                "laravel",
                 "locale",
                 "locales",
                 "localization",
-                "localizations",
-                "moonshine",
-                "nova",
-                "publisher",
-                "spark",
                 "translation",
-                "translations",
-                "ui"
+                "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/common/issues",
-                "source": "https://github.com/Laravel-Lang/common"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-11-07T20:54:11+00:00"
+            "time": "2026-12-02T03:47:25+00:00"
         },
         {
             "name": "laravel-lang/config",
-            "version": "1.17.1",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Laravel-Lang/config.git",
-                "reference": "7970b89045998b73aab4ffd99a04c6f7f5b3f4f8"
+                "reference": "02f8229ffeb427fca74724157f8043d18af6de07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/config/zipball/7970b89045998b73aab4ffd99a04c6f7f5b3f4f8",
-                "reference": "7970b89045998b73aab4ffd99a04c6f7f5b3f4f8",
+                "url": "https://api.github.com/repos/Laravel-Lang/config/zipball/02f8229ffeb427fca74724157f8043d18af6de07",
+                "reference": "02f8229ffeb427fca74724157f8043d18af6de07",
                 "shasum": ""
             },
             "require": {
-                "archtechx/enums": "^1.0",
-                "illuminate/config": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/locale-list": "^1.6",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "orchestra/testbench": "^8.23 || ^9.1 || ^10.0 || ^11.0",
-                "pestphp/pest": "^2.34 || ^3.0"
+                "illuminate/container": "^12.0 || ^13.0 || dev-master",
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/locale-list": "self.version",
+                "laravel-lang/locale-names": "self.version",
+                "laravel-lang/locales": "self.version",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "laravel": {
                     "providers": [
-                        "LaravelLang\\Config\\ServiceProvider"
+                        "LaravelLang\\Config\\LangConfigServiceProvider"
                     ]
                 }
             },
@@ -5369,8 +5041,7 @@
             "authors": [
                 {
                     "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://dragon-code.pro"
+                    "email": "helldar@dragon-code.pro"
                 },
                 {
                     "name": "Laravel-Lang Team",
@@ -5380,581 +5051,46 @@
             "description": "The Laravel-Lang config package",
             "keywords": [
                 "Laravel-lang",
-                "Settings",
                 "config",
-                "lang",
-                "languages",
-                "laravel",
-                "locale",
+                "i18n",
                 "locales",
                 "localization",
-                "localizations",
-                "translation",
                 "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/config/issues",
-                "source": "https://github.com/Laravel-Lang/config/tree/1.17.1"
+                "source": "https://github.com/Laravel-Lang/config/tree/20.0.0"
             },
-            "time": "2026-09-20T09:41:38+00:00"
+            "time": "2026-12-06T00:01:52+00:00"
         },
         {
-            "name": "laravel-lang/http-statuses",
-            "version": "3.13.2",
+            "name": "laravel-lang/country-names",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Laravel-Lang/http-statuses.git",
-                "reference": "2d33c7b4f5b268224c559c27c1220764b5391ae2"
+                "url": "https://github.com/Laravel-Lang/country-names.git",
+                "reference": "c87c9038621c6b0a25bdfb6a73cdd2f67bd3c63a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/http-statuses/zipball/2d33c7b4f5b268224c559c27c1220764b5391ae2",
-                "reference": "2d33c7b4f5b268224c559c27c1220764b5391ae2",
+                "url": "https://api.github.com/repos/Laravel-Lang/country-names/zipball/c87c9038621c6b0a25bdfb6a73cdd2f67bd3c63a",
+                "reference": "c87c9038621c6b0a25bdfb6a73cdd2f67bd3c63a",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "laravel-lang/publisher": "^14.1 || ^15.0 || ^16.0",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "laravel-lang/status-generator": "^1.19 || ^2.0",
-                "phpunit/phpunit": "^10.0 || ^11.0 || ^12.0",
-                "symfony/var-dumper": "^6.0 || ^7.0"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "LaravelLang\\HttpStatuses\\ServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\HttpStatuses\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro"
-                },
-                {
-                    "name": "Laravel-Lang Team",
-                    "homepage": "https://github.com/Laravel-Lang"
-                }
-            ],
-            "description": "Translation of HTTP statuses",
-            "keywords": [
-                "http",
-                "lang",
-                "languages",
-                "laravel",
-                "messages",
-                "status",
-                "translations"
-            ],
-            "support": {
-                "issues": "https://github.com/Laravel-Lang/http-statuses/issues",
-                "source": "https://github.com/Laravel-Lang/http-statuses/tree/3.13.2"
-            },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-05-30T12:11:06+00:00"
-        },
-        {
-            "name": "laravel-lang/json-fallback",
-            "version": "2.3.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Laravel-Lang/json-fallback.git",
-                "reference": "1b02c798da837c63e2d01f45b45bb49367d5b6a1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/json-fallback/zipball/1b02c798da837c63e2d01f45b45bb49367d5b6a1",
-                "reference": "1b02c798da837c63e2d01f45b45bb49367d5b6a1",
-                "shasum": ""
-            },
-            "require": {
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "illuminate/translation": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
-                "phpunit/phpunit": "^10.0 || ^11.0 || ^12.0"
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/config": "self.version",
+                "laravel-lang/exceptions": "self.version",
+                "laravel-lang/filesystem": "self.version",
+                "laravel-lang/library": "self.version",
+                "laravel-lang/locale-list": "self.version",
+                "php": "^8.3",
+                "symfony/polyfill-php86": "^1.43"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "LaravelLang\\JsonFallback\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://github.com/andrey-helldar"
-                },
-                {
-                    "name": "Felipe Dsdev",
-                    "homepage": "https://github.com/felipe-dsdev"
-                }
-            ],
-            "description": "Adds support for fallback JSON string translation",
-            "support": {
-                "issues": "https://github.com/Laravel-Lang/json-fallback/issues",
-                "source": "https://github.com/Laravel-Lang/json-fallback/tree/2.3.0"
-            },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-03-17T21:18:08+00:00"
-        },
-        {
-            "name": "laravel-lang/lang",
-            "version": "15.37.7",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Laravel-Lang/lang.git",
-                "reference": "07c03c1085fd666e6a9c08328ccd414eff4b00a8"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/lang/zipball/07c03c1085fd666e6a9c08328ccd414eff4b00a8",
-                "reference": "07c03c1085fd666e6a9c08328ccd414eff4b00a8",
-                "shasum": ""
-            },
-            "require": {
-                "ext-json": "*",
-                "laravel-lang/publisher": "^16.0",
-                "php": "^8.2"
-            },
-            "conflict": {
-                "laravel/framework": "<11.0.7"
-            },
-            "require-dev": {
-                "dragon-code/codestyler": "^6.0",
-                "laravel-lang/status-generator": "^2.11",
-                "phpunit/phpunit": "^11.0 || ^12.0",
-                "symfony/var-dumper": "^7.0"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "LaravelLang\\Lang\\ServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\Lang\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Laravel-Lang Team",
-                    "homepage": "https://github.com/Laravel-Lang"
-                }
-            ],
-            "description": "List of 126 languages for Laravel Framework, Laravel Jetstream, Laravel Fortify, Laravel Breeze, Laravel Cashier, Laravel Nova, Laravel Spark and Laravel UI",
-            "keywords": [
-                "lang",
-                "languages",
-                "laravel",
-                "lpm"
-            ],
-            "support": {
-                "issues": "https://github.com/Laravel-Lang/lang/issues",
-                "source": "https://github.com/Laravel-Lang/lang"
-            },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-11-07T19:09:28+00:00"
-        },
-        {
-            "name": "laravel-lang/locale-list",
-            "version": "1.7.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Laravel-Lang/locale-list.git",
-                "reference": "48e61c7f0a957420d4aaf5d35653889c25c4e2d4"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/locale-list/zipball/48e61c7f0a957420d4aaf5d35653889c25c4e2d4",
-                "reference": "48e61c7f0a957420d4aaf5d35653889c25c4e2d4",
-                "shasum": ""
-            },
-            "require": {
-                "archtechx/enums": "^0.3.2 || ^1.0",
-                "php": "^8.1"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\LocaleList\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://dragon-code.pro"
-                },
-                {
-                    "name": "Laravel-Lang Team",
-                    "homepage": "https://laravel-lang.com"
-                }
-            ],
-            "description": "List of localizations available in Laravel Lang projects",
-            "keywords": [
-                "Laravel-lang",
-                "lang",
-                "languages",
-                "laravel",
-                "locale",
-                "locales",
-                "localization",
-                "translation",
-                "translations"
-            ],
-            "support": {
-                "issues": "https://github.com/Laravel-Lang/locale-list/issues",
-                "source": "https://github.com/Laravel-Lang/locale-list"
-            },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-01-20T08:17:15+00:00"
-        },
-        {
-            "name": "laravel-lang/locales",
-            "version": "2.11.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Laravel-Lang/locales.git",
-                "reference": "761aa3cfbc5bbe29eb958c9839e7dd3806193bac"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/locales/zipball/761aa3cfbc5bbe29eb958c9839e7dd3806193bac",
-                "reference": "761aa3cfbc5bbe29eb958c9839e7dd3806193bac",
-                "shasum": ""
-            },
-            "require": {
-                "archtechx/enums": "^0.3.2 || ^1.0",
-                "dragon-code/support": "^6.11.3",
-                "ext-json": "*",
-                "illuminate/collections": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/config": "^1.12",
-                "laravel-lang/locale-list": "^1.5",
-                "laravel-lang/native-country-names": "^1.5",
-                "laravel-lang/native-currency-names": "^1.6",
-                "laravel-lang/native-locale-names": "^2.5",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
-                "pestphp/pest": "^2.24.1 || ^3.0 || ^4.0",
-                "symfony/var-dumper": "^6.0 || ^7.0"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "LaravelLang\\Locales\\ServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\Locales\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro"
-                },
-                {
-                    "name": "Laravel-Lang Team",
-                    "homepage": "https://laravel-lang.com"
-                }
-            ],
-            "description": "Basic functionality for working with localizations",
-            "keywords": [
-                "laravel",
-                "locale",
-                "locales",
-                "localization",
-                "translation",
-                "translations"
-            ],
-            "support": {
-                "issues": "https://github.com/Laravel-Lang/locales/issues",
-                "source": "https://github.com/Laravel-Lang/locales"
-            },
-            "time": "2026-03-17T22:40:41+00:00"
-        },
-        {
-            "name": "laravel-lang/models",
-            "version": "1.8.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Laravel-Lang/models.git",
-                "reference": "8a1e52c3f92fc65feb7e2b4c82637f7094ad93e1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/models/zipball/8a1e52c3f92fc65feb7e2b4c82637f7094ad93e1",
-                "reference": "8a1e52c3f92fc65feb7e2b4c82637f7094ad93e1",
-                "shasum": ""
-            },
-            "require": {
-                "composer/class-map-generator": "^1.3",
-                "illuminate/database": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/config": "^1.12",
-                "laravel-lang/locales": "^2.10.0",
-                "laravel/prompts": ">=0.1",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "laravel/pint": "^1.20",
-                "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
-                "pestphp/pest": "^2.34 || ^3.0 || ^4.0",
-                "pestphp/pest-plugin-laravel": "^2.4 || ^3.0 || ^4.0",
-                "symfony/var-dumper": "^6.0 || ^7.0"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "LaravelLang\\Models\\ServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\Models\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://dragon-code.pro",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Andrey Sokolov",
-                    "email": "walfireru@gmail.com",
-                    "homepage": "https://github.com/Quiss",
-                    "role": "Usability consultant"
-                },
-                {
-                    "name": "Laravel-Lang Team",
-                    "homepage": "https://github.com/Laravel-Lang"
-                }
-            ],
-            "description": "Easy and fast way to localize models",
-            "keywords": [
-                "database",
-                "l18n",
-                "languages",
-                "laravel",
-                "locales",
-                "localization",
-                "models",
-                "translate",
-                "translations"
-            ],
-            "support": {
-                "issues": "https://github.com/Laravel-Lang/models/issues",
-                "source": "https://github.com/Laravel-Lang/models"
-            },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-11-10T17:54:56+00:00"
-        },
-        {
-            "name": "laravel-lang/moonshine",
-            "version": "1.9.2",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Laravel-Lang/moonshine.git",
-                "reference": "3927bcf658d392c9f2eb03c773f52ff650b37f63"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/moonshine/zipball/3927bcf658d392c9f2eb03c773f52ff650b37f63",
-                "reference": "3927bcf658d392c9f2eb03c773f52ff650b37f63",
-                "shasum": ""
-            },
-            "require": {
-                "ext-json": "*",
-                "laravel-lang/publisher": "^15.0 || ^16.4.1",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "dragon-code/support": "^6.15.2",
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/lang": "^14.8 || ^15.14",
-                "laravel-lang/status-generator": "^2.12",
-                "phpunit/phpunit": "^10.0 || ^11.0 || ^12.0",
-                "symfony/var-dumper": "^6.3 || ^7.0"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "LaravelLang\\MoonShine\\ServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\MoonShine\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro"
-                },
-                {
-                    "name": "Laravel Lang Team",
-                    "homepage": "https://laravel-lang.com"
-                }
-            ],
-            "description": "Translation for MoonShine admin panel",
-            "keywords": [
-                "lang",
-                "languages",
-                "laravel",
-                "moonshine",
-                "translations"
-            ],
-            "support": {
-                "issues": "https://github.com/Laravel-Lang/moonshine/issues",
-                "source": "https://github.com/Laravel-Lang/moonshine/tree/1.9.2"
-            },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-05-30T12:11:41+00:00"
-        },
-        {
-            "name": "laravel-lang/native-country-names",
-            "version": "1.8.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Laravel-Lang/native-country-names.git",
-                "reference": "1d293138e34eb9e914bc4568cdebac2cb0a2eb0e"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/native-country-names/zipball/1d293138e34eb9e914bc4568cdebac2cb0a2eb0e",
-                "reference": "1d293138e34eb9e914bc4568cdebac2cb0a2eb0e",
-                "shasum": ""
-            },
-            "require": {
-                "dragon-code/support": "^6.11",
-                "ext-json": "*",
-                "illuminate/collections": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/locale-list": "^1.5",
-                "pestphp/pest": "^2.0 || ^3.0 || ^4.0",
-                "punic/punic": "^3.8",
-                "symfony/console": "^6.0 || ^7.0 || ^8.0",
-                "symfony/process": "^6.0 || ^7.0 || ^8.0",
-                "symfony/var-dumper": "^6.0 || ^7.0 || ^8.0",
-                "vlucas/phpdotenv": "^5.6"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\NativeCountryNames\\": "src/"
+                    "LaravelLang\\CountryNames\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -5976,10 +5112,7 @@
                 "Laravel-lang",
                 "countries",
                 "country",
-                "lang",
-                "languages",
-                "laravel",
-                "locale",
+                "i18n",
                 "locales",
                 "localization",
                 "territories",
@@ -5988,55 +5121,39 @@
                 "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/native-country-names/issues",
-                "source": "https://github.com/Laravel-Lang/native-country-names"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-03-17T22:01:15+00:00"
+            "time": "2026-12-02T18:20:20+00:00"
         },
         {
-            "name": "laravel-lang/native-currency-names",
-            "version": "1.10.0",
+            "name": "laravel-lang/currency-names",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Laravel-Lang/native-currency-names.git",
-                "reference": "7ebe95a9942bebf6afd61986fa18c82dade3d583"
+                "url": "https://github.com/Laravel-Lang/currency-names.git",
+                "reference": "061965fb459f7511a86c021f068a2163a2c4889b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/native-currency-names/zipball/7ebe95a9942bebf6afd61986fa18c82dade3d583",
-                "reference": "7ebe95a9942bebf6afd61986fa18c82dade3d583",
+                "url": "https://api.github.com/repos/Laravel-Lang/currency-names/zipball/061965fb459f7511a86c021f068a2163a2c4889b",
+                "reference": "061965fb459f7511a86c021f068a2163a2c4889b",
                 "shasum": ""
             },
             "require": {
-                "dragon-code/support": "^6.11",
                 "ext-json": "*",
-                "illuminate/collections": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/locale-list": "^1.2",
-                "pestphp/pest": "^2.0 || ^3.0 || ^4.0",
-                "punic/punic": "^3.8",
-                "symfony/console": "^6.0 || ^7.0",
-                "symfony/process": "^6.0 || ^7.0",
-                "symfony/var-dumper": "^6.0 || ^7.0",
-                "vlucas/phpdotenv": "^5.6"
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/config": "self.version",
+                "laravel-lang/exceptions": "self.version",
+                "laravel-lang/filesystem": "self.version",
+                "laravel-lang/library": "self.version",
+                "laravel-lang/locale-list": "self.version",
+                "php": "^8.3",
+                "symfony/polyfill-php86": "^1.43"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "LaravelLang\\NativeCurrencyNames\\": "src/"
+                    "LaravelLang\\CurrencyNames\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -6057,62 +5174,397 @@
             "keywords": [
                 "Laravel-lang",
                 "currency",
-                "lang",
-                "languages",
-                "laravel",
-                "locale",
+                "i18n",
                 "locales",
                 "localization",
                 "translation",
                 "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/native-currency-names/issues",
-                "source": "https://github.com/Laravel-Lang/native-currency-names"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-06-20T16:50:37+00:00"
+            "time": "2026-12-02T03:47:25+00:00"
         },
         {
-            "name": "laravel-lang/native-locale-names",
-            "version": "2.10.0",
+            "name": "laravel-lang/exceptions",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Laravel-Lang/native-locale-names.git",
-                "reference": "29d247897855a7bff9910090c94a262e7933d86d"
+                "url": "https://github.com/Laravel-Lang/exceptions.git",
+                "reference": "9379442108e47be087598488700c34685af54974"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/native-locale-names/zipball/29d247897855a7bff9910090c94a262e7933d86d",
-                "reference": "29d247897855a7bff9910090c94a262e7933d86d",
+                "url": "https://api.github.com/repos/Laravel-Lang/exceptions/zipball/9379442108e47be087598488700c34685af54974",
+                "reference": "9379442108e47be087598488700c34685af54974",
                 "shasum": ""
             },
             "require": {
-                "ext-json": "*",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/locale-list": "^1.2",
-                "pestphp/pest": "^2.24.3 || ^3.0 || ^4.0",
-                "punic/punic": "^3.8",
-                "symfony/console": "^6.0 || ^7.0",
-                "symfony/process": "^6.0 || ^7.0",
-                "symfony/var-dumper": "^6.0 || ^7.0"
+                "php": "^8.3"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "LaravelLang\\NativeLocaleNames\\": "src/"
+                    "LaravelLang\\Exceptions\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                },
+                {
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://laravel-lang.com"
+                }
+            ],
+            "description": "A set of exception classes for Laravel-Lang",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "localization",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-06T00:35:11+00:00"
+        },
+        {
+            "name": "laravel-lang/filesystem",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/filesystem.git",
+                "reference": "98d428e8cdc822d09b4888164f266a295aec7c90"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/filesystem/zipball/98d428e8cdc822d09b4888164f266a295aec7c90",
+                "reference": "98d428e8cdc822d09b4888164f266a295aec7c90",
+                "shasum": ""
+            },
+            "require": {
+                "brick/varexporter": "^0.7",
+                "composer-runtime-api": "^2.1",
+                "composer/semver": "^3.6",
+                "illuminate/container": "^12.0 || ^13.0 || dev-master",
+                "illuminate/filesystem": "^12.0 || ^13.0 || dev-master",
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/exceptions": "self.version",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "LaravelLang\\Filesystem\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                },
+                {
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://laravel-lang.com"
+                }
+            ],
+            "description": "The Laravel-Lang Filesystem package.",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "localization",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-06T00:35:11+00:00"
+        },
+        {
+            "name": "laravel-lang/http-statuses",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/http-statuses.git",
+                "reference": "db2dea20bca4f4d3038152f2df9d9b3ac3e6f0d1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/http-statuses/zipball/db2dea20bca4f4d3038152f2df9d9b3ac3e6f0d1",
+                "reference": "db2dea20bca4f4d3038152f2df9d9b3ac3e6f0d1",
+                "shasum": ""
+            },
+            "require": {
+                "laravel-lang/library": "self.version",
+                "laravel-lang/publisher": "self.version",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                },
+                {
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://github.com/Laravel-Lang"
+                }
+            ],
+            "description": "Translation of HTTP statuses",
+            "homepage": "https://laravel-lang.com",
+            "keywords": [
+                "Laravel-lang",
+                "http-statuses",
+                "i18n",
+                "messages",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-02T03:47:25+00:00"
+        },
+        {
+            "name": "laravel-lang/json-fallback",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/json-fallback.git",
+                "reference": "7be7360aec521f0f3f6353bf902a9fc57f65aa99"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/json-fallback/zipball/7be7360aec521f0f3f6353bf902a9fc57f65aa99",
+                "reference": "7be7360aec521f0f3f6353bf902a9fc57f65aa99",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/contracts": "^12.0 || ^13.0 || dev-master",
+                "illuminate/translation": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/exceptions": "self.version",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "LaravelLang\\JsonFallback\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro",
+                    "homepage": "https://dragon-code.pro"
+                },
+                {
+                    "name": "Felipe Dsdev",
+                    "homepage": "https://github.com/felipe-dsdev"
+                }
+            ],
+            "description": "Adds support for fallback JSON string translation",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "json-fallback",
+                "localization"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/json-fallback/tree/20.0.0"
+            },
+            "time": "2026-12-02T04:07:45+00:00"
+        },
+        {
+            "name": "laravel-lang/lang",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/lang.git",
+                "reference": "4f1b41d7990420c7ca5e6b09f9cec342c58b3baf"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/lang/zipball/4f1b41d7990420c7ca5e6b09f9cec342c58b3baf",
+                "reference": "4f1b41d7990420c7ca5e6b09f9cec342c58b3baf",
+                "shasum": ""
+            },
+            "require": {
+                "laravel-lang/library": "self.version",
+                "laravel-lang/publisher": "self.version",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://github.com/Laravel-Lang"
+                },
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                }
+            ],
+            "description": "Translations by native speakers for the Laravel ecosystem",
+            "homepage": "https://laravel-lang.com",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "localization",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-06T02:32:59+00:00"
+        },
+        {
+            "name": "laravel-lang/library",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/library.git",
+                "reference": "962db62b3367c3a7e89968ab9909f8da81ba2adb"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/library/zipball/962db62b3367c3a7e89968ab9909f8da81ba2adb",
+                "reference": "962db62b3367c3a7e89968ab9909f8da81ba2adb",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.3"
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                },
+                {
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://laravel-lang.com"
+                }
+            ],
+            "description": "A shared set of translated phrases for the Laravel-Lang ecosystem",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "locales",
+                "localization",
+                "translation",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-06T01:46:52+00:00"
+        },
+        {
+            "name": "laravel-lang/locale-list",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/locale-list.git",
+                "reference": "a8c832b7f5c0eadc649c075c25f84be811348a6a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/locale-list/zipball/a8c832b7f5c0eadc649c075c25f84be811348a6a",
+                "reference": "a8c832b7f5c0eadc649c075c25f84be811348a6a",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "LaravelLang\\LocaleList\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                },
+                {
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://laravel-lang.com"
+                }
+            ],
+            "description": "List of localizations available in Laravel Lang projects",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "locales",
+                "localization",
+                "translation",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-02T03:47:25+00:00"
+        },
+        {
+            "name": "laravel-lang/locale-names",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/locale-names.git",
+                "reference": "5aab889ec455f7d949ebd948524e96423a853064"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/locale-names/zipball/5aab889ec455f7d949ebd948524e96423a853064",
+                "reference": "5aab889ec455f7d949ebd948524e96423a853064",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/config": "self.version",
+                "laravel-lang/exceptions": "self.version",
+                "laravel-lang/filesystem": "self.version",
+                "laravel-lang/library": "self.version",
+                "laravel-lang/locale-list": "self.version",
+                "php": "^8.3",
+                "symfony/polyfill-php86": "^1.43"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "LaravelLang\\LocaleNames\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -6132,9 +5584,7 @@
             "description": "The project contains native translations of locale names",
             "keywords": [
                 "Laravel-lang",
-                "lang",
-                "languages",
-                "laravel",
+                "i18n",
                 "locale",
                 "locales",
                 "localization",
@@ -6142,63 +5592,228 @@
                 "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/native-locale-names/issues",
-                "source": "https://github.com/Laravel-Lang/native-locale-names"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-11-10T18:05:52+00:00"
+            "time": "2026-12-02T03:47:25+00:00"
         },
         {
-            "name": "laravel-lang/publisher",
-            "version": "16.9.0",
+            "name": "laravel-lang/locales",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Laravel-Lang/publisher.git",
-                "reference": "b0d1e7a60d6504ac2f2204315defd243cabe8385"
+                "url": "https://github.com/Laravel-Lang/locales.git",
+                "reference": "5cc0617ec5397d92c88e2f7e7d819724776f14a4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/publisher/zipball/b0d1e7a60d6504ac2f2204315defd243cabe8385",
-                "reference": "b0d1e7a60d6504ac2f2204315defd243cabe8385",
+                "url": "https://api.github.com/repos/Laravel-Lang/locales/zipball/5cc0617ec5397d92c88e2f7e7d819724776f14a4",
+                "reference": "5cc0617ec5397d92c88e2f7e7d819724776f14a4",
                 "shasum": ""
             },
             "require": {
-                "composer/semver": "^3.4",
-                "ext-json": "*",
-                "illuminate/collections": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "illuminate/console": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/config": "^1.12",
-                "laravel-lang/locales": "^2.10",
-                "league/commonmark": "^2.4.1",
-                "league/config": "^1.2",
-                "php": "^8.1"
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/config": "self.version",
+                "laravel-lang/exceptions": "self.version",
+                "laravel-lang/filesystem": "self.version",
+                "laravel-lang/locale-list": "self.version",
+                "laravel-lang/locale-names": "self.version",
+                "php": "^8.3"
             },
-            "conflict": {
-                "laravel-lang/attributes": "<2.0",
-                "laravel-lang/http-statuses": "<3.0",
-                "laravel-lang/lang": "<11.0"
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "LaravelLang\\Locales\\": "src/"
+                }
             },
-            "require-dev": {
-                "laravel-lang/json-fallback": "^2.2",
-                "orchestra/testbench": "^8.14 || ^9.0 || ^10.0 || ^11.0",
-                "phpunit/phpunit": "^10.4.2 || ^11.0 || ^12.0",
-                "symfony/var-dumper": "^6.3.6 || ^7.0"
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                },
+                {
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://laravel-lang.com"
+                }
+            ],
+            "description": "Basic functionality for working with localizations",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "locales",
+                "localization",
+                "translation",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-02T03:47:25+00:00"
+        },
+        {
+            "name": "laravel-lang/models",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/models.git",
+                "reference": "1fcd8db8854b1ef16949f9812b0262f3a180a8a2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/models/zipball/1fcd8db8854b1ef16949f9812b0262f3a180a8a2",
+                "reference": "1fcd8db8854b1ef16949f9812b0262f3a180a8a2",
+                "shasum": ""
+            },
+            "require": {
+                "composer/class-map-generator": "^1.9",
+                "ext-intl": "*",
+                "illuminate/console": "^12.0 || ^13.0 || dev-master",
+                "illuminate/contracts": "^12.0 || ^13.0 || dev-master",
+                "illuminate/database": "^12.0 || ^13.0 || dev-master",
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/config": "self.version",
+                "laravel-lang/exceptions": "self.version",
+                "laravel-lang/filesystem": "self.version",
+                "laravel-lang/locale-list": "self.version",
+                "laravel-lang/locale-names": "self.version",
+                "laravel-lang/locales": "self.version",
+                "php": "^8.3",
+                "symfony/polyfill-php86": "^1.43"
             },
             "type": "library",
             "extra": {
                 "laravel": {
                     "providers": [
-                        "LaravelLang\\Publisher\\ServiceProvider"
+                        "LaravelLang\\Models\\LangModelsServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "LaravelLang\\Models\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                },
+                {
+                    "name": "Andrey Sokolov",
+                    "email": "walfireru@gmail.com",
+                    "homepage": "https://github.com/Quiss",
+                    "role": "Usability consultant"
+                },
+                {
+                    "name": "Laravel-Lang Team",
+                    "homepage": "https://github.com/Laravel-Lang"
+                }
+            ],
+            "description": "Easy and fast way to localize models",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "locales",
+                "localization",
+                "models",
+                "translate",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-02T05:59:38+00:00"
+        },
+        {
+            "name": "laravel-lang/moonshine",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/moonshine.git",
+                "reference": "4785d247f8cd3114db71855b3c98d24b36c0b3bd"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/moonshine/zipball/4785d247f8cd3114db71855b3c98d24b36c0b3bd",
+                "reference": "4785d247f8cd3114db71855b3c98d24b36c0b3bd",
+                "shasum": ""
+            },
+            "require": {
+                "laravel-lang/library": "self.version",
+                "laravel-lang/publisher": "self.version",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Andrey Helldar",
+                    "email": "helldar@dragon-code.pro"
+                },
+                {
+                    "name": "Laravel Lang Team",
+                    "homepage": "https://laravel-lang.com"
+                }
+            ],
+            "description": "Translation for MoonShine admin panel",
+            "homepage": "https://laravel-lang.com",
+            "keywords": [
+                "Laravel-lang",
+                "i18n",
+                "localization",
+                "moonshine",
+                "translations"
+            ],
+            "support": {
+                "source": "https://github.com/Laravel-Lang/mona"
+            },
+            "time": "2026-12-06T02:39:22+00:00"
+        },
+        {
+            "name": "laravel-lang/publisher",
+            "version": "20.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Laravel-Lang/publisher.git",
+                "reference": "284a9e834a2d5f5b10b4fb58affda68853a8a644"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Laravel-Lang/publisher/zipball/284a9e834a2d5f5b10b4fb58affda68853a8a644",
+                "reference": "284a9e834a2d5f5b10b4fb58affda68853a8a644",
+                "shasum": ""
+            },
+            "require": {
+                "composer/semver": "^3.4",
+                "ext-json": "*",
+                "illuminate/console": "^12.0 || ^13.0 || dev-master",
+                "illuminate/container": "^12.0 || ^13.0 || dev-master",
+                "illuminate/filesystem": "^12.0 || ^13.0 || dev-master",
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/config": "self.version",
+                "laravel-lang/exceptions": "self.version",
+                "laravel-lang/filesystem": "self.version",
+                "laravel-lang/locale-list": "self.version",
+                "laravel-lang/locales": "self.version",
+                "laravel/prompts": ">=0.3.27",
+                "league/commonmark": "^2.10.7",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "LaravelLang\\Publisher\\LangPublisherServiceProvider"
                     ]
                 }
             },
@@ -6224,87 +5839,54 @@
             "description": "Localization publisher for your Laravel application",
             "keywords": [
                 "Laravel-lang",
-                "breeze",
-                "cashier",
-                "fortify",
-                "framework",
                 "i18n",
-                "jetstream",
-                "lang",
-                "languages",
-                "laravel",
-                "locale",
                 "locales",
                 "localization",
                 "localizations",
-                "lpm",
-                "lumen",
-                "nova",
-                "publisher",
-                "spark",
-                "trans",
                 "translation",
-                "translations",
-                "validations"
+                "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/publisher/issues",
-                "source": "https://github.com/Laravel-Lang/publisher"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-11-07T09:39:33+00:00"
+            "time": "2026-12-06T00:35:11+00:00"
         },
         {
             "name": "laravel-lang/routes",
-            "version": "1.11.0",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Laravel-Lang/routes.git",
-                "reference": "29d7f83f2679f51187aa4e761d73bb4e0d133bf4"
+                "reference": "7f82c9c2cea02e9557b4b36dba1b49e9b02b4472"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/routes/zipball/29d7f83f2679f51187aa4e761d73bb4e0d133bf4",
-                "reference": "29d7f83f2679f51187aa4e761d73bb4e0d133bf4",
+                "url": "https://api.github.com/repos/Laravel-Lang/routes/zipball/7f82c9c2cea02e9557b4b36dba1b49e9b02b4472",
+                "reference": "7f82c9c2cea02e9557b4b36dba1b49e9b02b4472",
                 "shasum": ""
             },
             "require": {
-                "codezero/browser-locale": "^3.4",
-                "dragon-code/support": "^6.13",
-                "illuminate/config": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "illuminate/http": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "illuminate/routing": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
-                "laravel-lang/config": "^1.13",
-                "laravel-lang/locales": "^2.10",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "orchestra/testbench": "^8.23 || ^9.1 || ^10.0 || ^11.0",
-                "pestphp/pest": "^2.34 || ^3.0 || ^4.0",
-                "pestphp/pest-plugin-laravel": "^2.4 || ^3.0 || ^4.0",
-                "symfony/var-dumper": "^6.0 || ^7.0 || ^8.0"
+                "ext-intl": "*",
+                "illuminate/database": "^12.0 || ^13.0 || dev-master",
+                "illuminate/http": "^12.0 || ^13.0 || dev-master",
+                "illuminate/support": "^12.0 || ^13.0 || dev-master",
+                "laravel-lang/config": "self.version",
+                "laravel-lang/exceptions": "self.version",
+                "laravel-lang/locale-names": "self.version",
+                "laravel-lang/locales": "self.version",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "laravel": {
                     "providers": [
-                        "LaravelLang\\Routes\\ServiceProvider"
+                        "LaravelLang\\Routes\\LangRoutesServiceProvider"
                     ]
                 }
             },
             "autoload": {
                 "files": [
-                    "helpers/functions.php"
+                    "src/helpers.php"
                 ],
                 "psr-4": {
                     "LaravelLang\\Routes\\": "src/"
@@ -6317,77 +5899,47 @@
             "authors": [
                 {
                     "name": "Andrey Helldar",
-                    "email": "helldar@dragon-code.pro",
-                    "homepage": "https://dragon-code.pro"
+                    "email": "helldar@dragon-code.pro"
                 },
                 {
                     "name": "Laravel-Lang Team",
-                    "homepage": "https://github.com/Laravel-Lang"
+                    "homepage": "https://laravel-lang.com"
                 }
             ],
             "description": "Easy and fast way to localize routes",
             "keywords": [
-                "l18n",
-                "languages",
-                "laravel",
+                "Laravel-lang",
+                "i18n",
                 "localization",
                 "routes",
                 "translate",
                 "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/routes/issues",
-                "source": "https://github.com/Laravel-Lang/routes"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-03-17T23:06:16+00:00"
+            "time": "2026-12-02T04:07:13+00:00"
         },
         {
             "name": "laravel-lang/starter-kits",
-            "version": "1.17.1",
+            "version": "20.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Laravel-Lang/starter-kits.git",
-                "reference": "1de9547644309a18da42647546beaa1c163a8f35"
+                "reference": "dcac2ab0049e878baeaf785799c61cff3beca5da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Laravel-Lang/starter-kits/zipball/1de9547644309a18da42647546beaa1c163a8f35",
-                "reference": "1de9547644309a18da42647546beaa1c163a8f35",
+                "url": "https://api.github.com/repos/Laravel-Lang/starter-kits/zipball/dcac2ab0049e878baeaf785799c61cff3beca5da",
+                "reference": "dcac2ab0049e878baeaf785799c61cff3beca5da",
                 "shasum": ""
             },
             "require": {
-                "ext-json": "*",
-                "laravel-lang/publisher": "^16.6",
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "laravel-lang/status-generator": "^2.13",
-                "phpunit/phpunit": "^11.0 || ^12.0",
-                "symfony/var-dumper": "^7.0"
+                "laravel-lang/library": "self.version",
+                "laravel-lang/publisher": "self.version",
+                "php": "^8.3"
             },
             "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "LaravelLang\\StarterKits\\ServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "LaravelLang\\StarterKits\\": "src/"
-                }
-            },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
@@ -6403,30 +5955,17 @@
                 }
             ],
             "description": "Translations for Laravel Starter Kits",
+            "homepage": "https://laravel-lang.com",
             "keywords": [
+                "Laravel-lang",
                 "i18n",
-                "lang",
-                "languages",
-                "laravel",
-                "starter-kit",
-                "starter-kits",
+                "localization",
                 "translations"
             ],
             "support": {
-                "issues": "https://github.com/Laravel-Lang/starter-kits/issues",
-                "source": "https://github.com/Laravel-Lang/starter-kits/tree/1.17.1"
+                "source": "https://github.com/Laravel-Lang/mona"
             },
-            "funding": [
-                {
-                    "url": "https://boosty.to/dragon-code",
-                    "type": "boosty"
-                },
-                {
-                    "url": "https://yoomoney.ru/to/410012608840929",
-                    "type": "yoomoney"
-                }
-            ],
-            "time": "2026-11-04T11:46:44+00:00"
+            "time": "2026-12-06T02:33:15+00:00"
         },
         {
             "name": "laravel/facade-documenter",
@@ -6462,16 +6001,16 @@
         },
         {
             "name": "laravel/framework",
-            "version": "v13.44.1",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "8a8c4a84852869e13190d89f9da873cd9a70f14c"
+                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/8a8c4a84852869e13190d89f9da873cd9a70f14c",
-                "reference": "8a8c4a84852869e13190d89f9da873cd9a70f14c",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
+                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
                 "shasum": ""
             },
             "require": {
@@ -6691,7 +6230,7 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-24T16:10:06+00:00"
+            "time": "2026-12-01T17:10:21+00:00"
         },
         {
             "name": "laravel/prompts",
@@ -6814,16 +6353,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.10",
+            "version": "2.10.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0"
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3e956235b26ea34ea721a302e27eae9a32cb9ef0",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
                 "shasum": ""
             },
             "require": {
@@ -6917,7 +6456,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-26T14:08:53+00:00"
+            "time": "2026-12-01T12:13:14+00:00"
         },
         {
             "name": "league/config",
@@ -7694,16 +7233,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.1",
+            "version": "3.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
                 "shasum": ""
             },
             "require": {
@@ -7722,13 +7261,13 @@
             "require-dev": {
                 "doctrine/dbal": "^3.6.3 || ^4.0",
                 "doctrine/orm": "^2.15.2 || ^3.0",
-                "friendsofphp/php-cs-fixer": "^v3.87.1",
-                "kylekatarnls/multi-tester": "^2.5.3",
-                "phpmd/phpmd": "^3.0@dev",
+                "friendsofphp/php-cs-fixer": "^3.95.32",
+                "kylekatarnls/multi-tester": "^2.6.1",
+                "phpmd/phpmd": "^3.0.0",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.1.22",
-                "phpunit/phpunit": "^10.5.53",
-                "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                "phpstan/phpstan": "^2.3.7",
+                "phpunit/phpunit": "^10.5.67",
+                "squizlabs/php_codesniffer": "^4.0.4"
             },
             "bin": [
                 "bin/carbon"
@@ -7796,7 +7335,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:32:48+00:00"
+            "time": "2026-12-02T10:25:43+00:00"
         },
         {
             "name": "nette/neon",
@@ -17528,16 +17067,16 @@
         },
         {
             "name": "symfony/polyfill-deepclone",
-            "version": "v1.43.2",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-deepclone.git",
-                "reference": "82274308b59f6e96f53a3fb37fc40877d843e5a5"
+                "reference": "cd7a13b7105f67b3a4c72fc1ba7809053804353a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-deepclone/zipball/82274308b59f6e96f53a3fb37fc40877d843e5a5",
-                "reference": "82274308b59f6e96f53a3fb37fc40877d843e5a5",
+                "url": "https://api.github.com/repos/symfony/polyfill-deepclone/zipball/cd7a13b7105f67b3a4c72fc1ba7809053804353a",
+                "reference": "cd7a13b7105f67b3a4c72fc1ba7809053804353a",
                 "shasum": ""
             },
             "require": {
@@ -17591,7 +17130,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-deepclone/tree/v1.43.2"
+                "source": "https://github.com/symfony/polyfill-deepclone/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -17611,20 +17150,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-14T07:17:09+00:00"
+            "time": "2026-12-05T08:29:24+00:00"
         },
         {
             "name": "symfony/polyfill-intl-grapheme",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-grapheme.git",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8"
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/5a8f33c87aeecffce24e721b5064fab05f4becf8",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
                 "shasum": ""
             },
             "require": {
@@ -17673,7 +17212,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -17693,7 +17232,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-15T09:18:53+00:00"
+            "time": "2026-12-05T12:29:26+00:00"
         },
         {
             "name": "symfony/polyfill-intl-idn",
@@ -17869,16 +17408,16 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -17930,7 +17469,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -17950,7 +17489,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php73",
@@ -18438,16 +17977,16 @@
         },
         {
             "name": "symfony/polyfill-php86",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-php86.git",
-                "reference": "8840df45b24f33a49dc419fa18dc0057231ae1d8"
+                "reference": "f21550b79a9ab7aafc90c05837329890eed078af"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/8840df45b24f33a49dc419fa18dc0057231ae1d8",
-                "reference": "8840df45b24f33a49dc419fa18dc0057231ae1d8",
+                "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/f21550b79a9ab7aafc90c05837329890eed078af",
+                "reference": "f21550b79a9ab7aafc90c05837329890eed078af",
                 "shasum": ""
             },
             "require": {
@@ -18494,7 +18033,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-php86/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-php86/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -18514,7 +18053,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:46:47+00:00"
+            "time": "2026-12-05T12:28:43+00:00"
         },
         {
             "name": "symfony/polyfill-time",
