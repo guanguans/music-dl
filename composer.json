@@ -52,7 +52,7 @@
         "guanguans/rector-rules": "^1.8",
         "jbelien/phpstan-sarif-formatter": "^1.2",
         "larastan/larastan": "^3.12",
-        "laravel-lang/common": "^6.8",
+        "laravel-lang/common": "^20.0",
         "laravel/facade-documenter": "dev-main",
         "mockery/mockery": "^1.6",
         "nicksdot/phpstan-phpstorm-error-identifiers": "^0.3",
